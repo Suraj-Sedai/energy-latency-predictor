@@ -1,0 +1,16 @@
+# --- Measurement (gate.py, sweep.py, measure.py, check_oom.py, download_models.py) ---
+# Needs an NVIDIA GPU with a CUDA build of PyTorch. Install torch from the
+# index for your CUDA version (https://pytorch.org/get-started/locally/),
+# e.g. pip install torch --index-url https://download.pytorch.org/whl/cu128
+torch>=2.4
+transformers>=4.45
+pynvml>=12.0
+
+# --- Analysis (notebooks/) ---
+# Runs on any machine, no GPU needed: it only reads the CSVs in data/.
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+scikit-learn>=1.4
+matplotlib>=3.8
+jupyter
